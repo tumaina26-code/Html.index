@@ -1,1 +1,1 @@
-Ampear
+.Ampear
